@@ -1,0 +1,46 @@
+=== EVALUASI GAUSSIAN NAIVE BAYES (MFCC 156 FITUR + AUGMENTASI LATIH) ===
+Dataset: 350 sampel, 156 fitur, 24 kelas
+Akurasi Stratified 5-Fold CV : 87.43% (306/350)
+Akurasi Leave-One-Out CV     : 88.86% (311/350)
+
+Evaluasi per kata (5-Fold CV):
+Kata          Benar    Prec     Rec      F1
+batal           8/10    1.00    0.80    0.89
+belajar        19/20    0.90    0.95    0.93
+capek          17/20    1.00    0.85    0.92
+delapan         9/10    0.82    0.90    0.86
+dua            17/20    0.85    0.85    0.85
+empat           9/10    0.60    0.90    0.72
+enam            9/10    0.90    0.90    0.90
+fokus           9/10    0.82    0.90    0.86
+halo           10/10    1.00    1.00    1.00
+hibur          10/10    1.00    1.00    1.00
+istirahat      19/20    0.95    0.95    0.95
+jadwal         18/20    0.90    0.90    0.90
+jam            10/10    0.83    1.00    0.91
+lima            6/10    1.00    0.60    0.75
+minum          20/20    0.95    1.00    0.98
+mochi           9/10    0.82    0.90    0.86
+nol            10/10    1.00    1.00    1.00
+rapat          15/20    0.79    0.75    0.77
+satu           15/20    1.00    0.75    0.86
+sembilan        8/10    0.89    0.80    0.84
+tiga           14/20    0.82    0.70    0.76
+tujuh          17/20    0.74    0.85    0.79
+ulang          18/20    0.90    0.90    0.90
+ya             10/10    0.71    1.00    0.83
+
+Macro F1-Score (5-Fold CV): 0.8754
+
+Kesalahan prediksi terbanyak (5-Fold CV):
+  rapat -> empat: 4x
+  tiga -> ya: 3x
+  tiga -> jam: 2x
+  satu -> tujuh: 2x
+  satu -> mochi: 2x
+  jadwal -> ulang: 2x
+  capek -> tiga: 2x
+  ulang -> enam: 1x
+  ulang -> empat: 1x
+  tujuh -> ya: 1x
+Akurasi training model final (350/350 sampel asli): 92.86%
