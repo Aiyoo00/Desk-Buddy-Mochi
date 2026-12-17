@@ -20,6 +20,14 @@ Proyek ini dibuat untuk memenuhi **Tugas Besar Kecerdasan Buatan** (jalur Pengen
 
 ---
 
+## Prototipe Perangkat Keras
+
+| Rangkaian Perkabelan | Prototipe Aktif (OLED Mochi Menyala) |
+| :---: | :---: |
+| ![Rangkaian Desk Buddy Mochi](Photo/WhatsApp%20Image%202026-12-17%20at%2016.33.42.jpeg) | ![Desk Buddy Mochi Aktif](Photo/WhatsApp%20Image%202026-12-17%20at%2016.26.43%20%281%29.jpeg) |
+
+---
+
 ## Spesifikasi Hardware & Pinout
 
 Mikrokontroler: **STM32F411CEU6 Black Pill** (`SYSCLK = 96 MHz`, `USB = 48 MHz`, Flash `512 KB`, SRAM `128 KB`).
@@ -81,6 +89,7 @@ Kata dengan skor `F1 >= 0.95` pada 5-Fold CV (24 kelas penuh): `halo` (`1.00`), 
 Mochi/
 ├── README.md
 ├── .gitignore
+├── Photo/                       # Foto dokumentasi rangkaian & prototipe aktif
 ├── Python/
 │   ├── dataset/                 # 350 file audio WAV (24 kosakata)
 │   ├── requirements.txt         # Dependensi Python (numpy, pyserial)
