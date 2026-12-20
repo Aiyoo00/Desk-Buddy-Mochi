@@ -14,9 +14,10 @@ Python/dataset/*
 DeskBuddy_Mochi/Debug/
 DeskBuddy_Mochi/Release/
 
-# OS / Editor
+# OS / Editor / Office lock files
 .DS_Store
 Thumbs.db
+~$*
 
 # Folder di luar proyek Mochi
 Laporan_SKM_Kelompok04_Rapih/
