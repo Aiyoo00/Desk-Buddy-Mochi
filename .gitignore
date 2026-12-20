@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Dataset audio pribadi (privasi suara - pengguna merekam dataset sendiri)
+Python/dataset/*
+!Python/dataset/README.md
+*.wav
+
+# STM32CubeIDE workspace metadata & build outputs
+.metadata/
+DeskBuddy_Mochi/Debug/
+DeskBuddy_Mochi/Release/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Folder di luar proyek Mochi
+Laporan_SKM_Kelompok04_Rapih/
